@@ -18,6 +18,8 @@ python -m parcelsplit serve
 
 브라우저에서 http://127.0.0.1:8000 을 엽니다. 대시보드는 Python으로 미리 생성한 예제 결과를 표시합니다. 전략 카드, 시나리오, 약속 배송일과 표본을 선택해 비교할 수 있습니다.
 
+첫 화면은 전략별 차이가 드러나는 표본 44를 예시로 선택했습니다. 반복 평가 결과에는 시드 1000~1099의 전체 주문을 사용합니다.
+
 ```bash
 python -m unittest discover -s tests -v
 python -m parcelsplit benchmark --orders 100 --seed 1000 --output results

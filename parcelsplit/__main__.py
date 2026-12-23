@@ -40,7 +40,7 @@ def main() -> None:
         else:
             handler = partial(SimpleHTTPRequestHandler, directory=str(WEB))
             with ThreadingHTTPServer(("127.0.0.1", args.port), handler) as server:
-                print(f"ParcelSplit: http://127.0.0.1:{args.port}", flush=True)
+                print(f"ParcelSplit: http://127.0.0.1:{server.server_address[1]}", flush=True)
                 try:
                     server.serve_forever()
                 except KeyboardInterrupt:

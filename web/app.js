@@ -27,7 +27,7 @@ function availableSeeds(profile) {
     .filter(key => key.startsWith(profile + ':')).map(key => Number(key.split(':')[1])))].sort((a, b) => a - b);
 }
 
-function setSeeds(preferred = 42) {
+function setSeeds(preferred = 44) {
   const seeds = availableSeeds($('profile').value);
   $('seed').replaceChildren(...seeds.map(seed => {
     const option = element('option', '', '표본 ' + seed);
@@ -116,7 +116,8 @@ function reset() {
   $('profile').value = 'balanced';
   $('deadline').value = '3';
   selected = 'optimal';
-  setSeeds(42);
+  document.querySelector('.inventory details').open = false;
+  setSeeds(44);
   render();
 }
 
