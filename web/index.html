@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f8">
+  <title>ParcelSplit · 배송 분할 비용 비교</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none">
+            <path d="M14 3.5 24 8.8v10.4L14 24.5 4 19.2V8.8L14 3.5Zm0 10.7 10-5.4M14 14.2v10.3M4 8.8l10 5.4m-5-8 10 5.3" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <strong>ParcelSplit</strong>
+        <span class="divider"></span>
+        <span class="brand-sub">배송 운영 분석</span>
+      </div>
+      <span class="status"><i></i> 가상 주문</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">ORDER FULFILLMENT</p>
+      <h1>배송 분할 비용 비교</h1>
+      <p>창고별 재고와 약속 배송일을 바탕으로 주문 배정 전략을 비교합니다.</p>
+    </section>
+
+    <div class="workspace">
+      <aside class="panel controls" aria-labelledby="conditions-title">
+        <div class="panel-head">
+          <h2 id="conditions-title">주문 조건</h2>
+          <button id="reset" class="text-button" type="button">초기화</button>
+        </div>
+        <div class="control">
+          <label for="profile">시나리오</label>
+          <select id="profile">
+            <option value="balanced">일반 주문</option>
+            <option value="fragmented">재고 분산</option>
+            <option value="urgent">긴급 배송</option>
+          </select>
+          <p id="profile-note" class="hint"></p>
+        </div>
+        <div class="control">
+          <label for="deadline">약속 배송일</label>
+          <select id="deadline">
+            <option value="1">1일 이내</option>
+            <option value="2">2일 이내</option>
+            <option value="3">3일 이내</option>
+            <option value="4">4일 이내</option>
+            <option value="5">5일 이내</option>
+          </select>
+        </div>
+        <div class="control">
+          <label for="seed">주문 표본</label>
+          <select id="seed"></select>
+        </div>
+        <button id="next" class="secondary" type="button">다음 주문 표본</button>
+        <p class="hint penalty">지연 비용은 상품 1개당 하루 1,600원으로 가정합니다.</p>
+      </aside>
+
+      <div class="results">
+        <section aria-labelledby="compare-title">
+          <div class="section-head">
+            <h2 id="compare-title">전략별 비용</h2>
+            <p id="summary" class="muted" aria-live="polite"></p>
+          </div>
+          <div id="plans" class="plan-grid" aria-label="배송 전략 선택"></div>
+          <div class="legend">
+            <span><i class="shipping"></i> 배송비</span>
+            <span><i class="delay"></i> 지연 비용</span>
+            <span class="legend-note">카드를 선택하면 배정 내역이 바뀝니다.</span>
+          </div>
+        </section>
+
+        <section class="panel allocation" aria-labelledby="allocation-title">
+          <div class="panel-head">
+            <div>
+              <h2 id="allocation-title">창고별 배정</h2>
+              <p id="selected-plan" class="muted"></p>
+            </div>
+          </div>
+          <div id="shipments" class="shipments" aria-live="polite"></div>
+        </section>
+
+        <section class="panel inventory" aria-labelledby="inventory-title">
+          <div class="panel-head">
+            <h2 id="inventory-title">주문과 재고</h2>
+            <span id="order-count" class="count"></span>
+          </div>
+          <p id="order-items" class="order-items"></p>
+          <details>
+            <summary>창고별 재고표 보기</summary>
+            <div class="table-wrap">
+              <table id="stock-table"></table>
+            </div>
+          </details>
+        </section>
+      </div>
+    </div>
+    <footer>가상 재고와 배송 조건을 사용한 비교입니다. 실제 배송비와 도착일은 별도 검증이 필요합니다.</footer>
+  </main>
+  <script src="./demo-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

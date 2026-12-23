@@ -1,0 +1,10 @@
+﻿profile,method,orders,mean_shipping_cost,mean_delay_cost,mean_total_cost,mean_parcels,mean_regret_pct,optimal_share_pct
+balanced,nearest,100,14216.4,928,15144.4,2.44,24.72,11.0
+balanced,greedy,100,11374.1,4544,15918.1,2.33,22.91,40.0
+balanced,optimal,100,11283.2,1520,12803.2,2.03,0.0,100.0
+fragmented,nearest,100,17217.9,4912,22129.9,3.55,8.16,20.0
+fragmented,greedy,100,15970.7,6240,22210.7,3.42,7.19,52.0
+fragmented,optimal,100,15531.3,5344,20875.3,3.24,0.0,100.0
+urgent,nearest,100,14216.4,3440,17656.4,2.44,8.59,40.0
+urgent,greedy,100,13037.8,6992,20029.8,2.39,22.03,41.0
+urgent,optimal,100,12815,3856,16671,2.16,0.0,100.0

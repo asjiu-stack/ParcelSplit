@@ -1,0 +1,101 @@
+[
+  {
+    "profile": "balanced",
+    "method": "nearest",
+    "orders": 100,
+    "mean_shipping_cost": 14216.4,
+    "mean_delay_cost": 928,
+    "mean_total_cost": 15144.4,
+    "mean_parcels": 2.44,
+    "mean_regret_pct": 24.72,
+    "optimal_share_pct": 11.0
+  },
+  {
+    "profile": "balanced",
+    "method": "greedy",
+    "orders": 100,
+    "mean_shipping_cost": 11374.1,
+    "mean_delay_cost": 4544,
+    "mean_total_cost": 15918.1,
+    "mean_parcels": 2.33,
+    "mean_regret_pct": 22.91,
+    "optimal_share_pct": 40.0
+  },
+  {
+    "profile": "balanced",
+    "method": "optimal",
+    "orders": 100,
+    "mean_shipping_cost": 11283.2,
+    "mean_delay_cost": 1520,
+    "mean_total_cost": 12803.2,
+    "mean_parcels": 2.03,
+    "mean_regret_pct": 0.0,
+    "optimal_share_pct": 100.0
+  },
+  {
+    "profile": "fragmented",
+    "method": "nearest",
+    "orders": 100,
+    "mean_shipping_cost": 17217.9,
+    "mean_delay_cost": 4912,
+    "mean_total_cost": 22129.9,
+    "mean_parcels": 3.55,
+    "mean_regret_pct": 8.16,
+    "optimal_share_pct": 20.0
+  },
+  {
+    "profile": "fragmented",
+    "method": "greedy",
+    "orders": 100,
+    "mean_shipping_cost": 15970.7,
+    "mean_delay_cost": 6240,
+    "mean_total_cost": 22210.7,
+    "mean_parcels": 3.42,
+    "mean_regret_pct": 7.19,
+    "optimal_share_pct": 52.0
+  },
+  {
+    "profile": "fragmented",
+    "method": "optimal",
+    "orders": 100,
+    "mean_shipping_cost": 15531.3,
+    "mean_delay_cost": 5344,
+    "mean_total_cost": 20875.3,
+    "mean_parcels": 3.24,
+    "mean_regret_pct": 0.0,
+    "optimal_share_pct": 100.0
+  },
+  {
+    "profile": "urgent",
+    "method": "nearest",
+    "orders": 100,
+    "mean_shipping_cost": 14216.4,
+    "mean_delay_cost": 3440,
+    "mean_total_cost": 17656.4,
+    "mean_parcels": 2.44,
+    "mean_regret_pct": 8.59,
+    "optimal_share_pct": 40.0
+  },
+  {
+    "profile": "urgent",
+    "method": "greedy",
+    "orders": 100,
+    "mean_shipping_cost": 13037.8,
+    "mean_delay_cost": 6992,
+    "mean_total_cost": 20029.8,
+    "mean_parcels": 2.39,
+    "mean_regret_pct": 22.03,
+    "optimal_share_pct": 41.0
+  },
+  {
+    "profile": "urgent",
+    "method": "optimal",
+    "orders": 100,
+    "mean_shipping_cost": 12815,
+    "mean_delay_cost": 3856,
+    "mean_total_cost": 16671,
+    "mean_parcels": 2.16,
+    "mean_regret_pct": 0.0,
+    "optimal_share_pct": 100.0
+  }
+]
