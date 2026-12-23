@@ -1,4 +1,9 @@
-# ParcelSplit
+<p align="center">
+  <img src="./assets/portfolio-cover.svg" alt="ParcelSplit 프로젝트 표지" width="100%" />
+</p>
+
+<p align="center"><strong>창고 재고와 배송일을 고려해 주문 분할 비용을 비교하는 Python 프로젝트.</strong></p>
+<p align="center">Python · Dynamic Programming</p>
 
 창고별 재고와 약속 배송일을 고려해 하나의 주문을 여러 소포로 배정하는 Python 프로젝트입니다. 배송비와 지연 비용을 합산해 세 전략의 비용과 창고별 배정 결과를 비교합니다.
 

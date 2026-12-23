@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="ParcelSplit project cover">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#25253e"/><stop offset="1" stop-color="#151a26"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b9a8ff" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect x="710" width="490" height="260" fill="url(#grid)"/>
+  <path d="M56 47 H85" stroke="#b9a8ff" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="98" y="52" fill="#b9a8ff" font-size="13" font-weight="700" letter-spacing="2.1">PERSONAL 02 / OPTIMIZATION</text>
+    <text x="54" y="139" fill="#f8f8fa" font-size="66" font-weight="700" letter-spacing="-2.5">ParcelSplit</text>
+    <text x="57" y="187" fill="#d4d9e3" font-size="22">Order splitting optimizer</text>
+  </g>
+  <g transform="translate(811 9)" color="#b9a8ff" fill="none" stroke="#b9a8ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="25" y="85" width="82" height="82" rx="12"/>
+      <path d="M107 126 H153 V63 H197 M153 126 V189 H197"/>
+      <rect x="197" y="25" width="86" height="74" rx="12"/>
+      <rect x="197" y="152" width="86" height="74" rx="12"/>
+      <path d="M48 103 H84 M48 117 H73 M217 44 H263 M217 171 H263" opacity=".5"/>
+      <circle cx="153" cy="126" r="5" fill="currentColor"/>
+    </g>
+  <path d="M56 226 H290" stroke="#b9a8ff" stroke-opacity=".45"/>
+</svg>
